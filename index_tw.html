@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geomatics Engineering Calculators</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <strong>EE | GEOMATICS</strong>
+    <div>
+        <a href="index.html">HOME</a>
+        <a href="index_tw.html">TERM WORK</a>
+    </div>
+</nav>
+
+<header>
+    <p>GEO 101E | TERM PROJECT 2026</p>
+    <h1>Geomatics Engineering Calculators</h1>
+    <p>Mathematics, surveying and spatial technologies</p>
+</header>
+
+<main>
+
+<section>
+    <span class="number">01 / LINEAR ALGEBRA</span>
+    <h2>Matrix Multiplication</h2>
+    <p>Enter two matrices, up to 5 × 5. 
+    Separate values with spaces and rows with new lines.</p>
+
+    <label>Matrix A</label>
+    <textarea id="matrixA">1 2
+3 4</textarea>
+
+    <label>Matrix B</label>
+    <textarea id="matrixB">5 6
+7 8</textarea>
+
+    <button onclick="calculateMatrix()">Calculate</button>
+    <pre id="matrixResult" class="result"></pre>
+</section>
+
+<section>
+    <span class="number">02 / SPATIAL TECHNOLOGIES</span>
+    <h2>Coordinate Transformation</h2>
+    <p>2D similarity transformation using two common points.</p>
+
+    <label>Point 1 – Source X, Y</label>
+    <input id="source1" value="0, 0">
+
+    <label>Point 1 – Target X, Y</label>
+    <input id="target1" value="100, 200">
+
+    <label>Point 2 – Source X, Y</label>
+    <input id="source2" value="10, 0">
+
+    <label>Point 2 – Target X, Y</label>
+    <input id="target2" value="120, 200">
+
+    <label>New Point – Source X, Y</label>
+    <input id="newPoint" value="5, 5">
+
+    <button onclick="transformCoordinates()">
+        Transform Coordinates
+    </button>
+    <pre id="transformResult" class="result"></pre>
+</section>
+
+<section>
+    <span class="number">03 / SURVEYING</span>
+    <h2>Fundamental Calculations</h2>
+    <p>X represents Northing and Y represents Easting.
+    Azimuth is measured clockwise from north.</p>
+
+    <h3>Direct Calculation</h3>
+
+    <label>Point A – X, Y</label>
+    <input id="pointA" value="100, 200">
+
+    <label>Horizontal Distance (m)</label>
+    <input id="distance" type="number" value="50">
+
+    <label>Azimuth (degrees)</label>
+    <input id="azimuth" type="number" value="90">
+
+    <button onclick="directCalculation()">
+        Calculate Point B
+    </button>
+    <pre id="directResult" class="result"></pre>
+
+    <h3>Inverse Calculation</h3>
+
+    <label>Point A – X, Y</label>
+    <input id="inverseA" value="100, 200">
+
+    <label>Point B – X, Y</label>
+    <input id="inverseB" value="100, 250">
+
+    <button onclick="inverseCalculation()">
+        Calculate Distance and Azimuth
+    </button>
+    <pre id="inverseResult" class="result"></pre>
+</section>
+
+<section>
+    <span class="number">04 / TRIGONOMETRY</span>
+    <h2>Trigonometric Calculations</h2>
+    <p>Enter four angles in degrees.</p>
+
+    <label>Angle 1</label>
+    <input id="angle1" type="number" value="30">
+
+    <label>Angle 2</label>
+    <input id="angle2" type="number" value="45">
+
+    <label>Angle 3</label>
+    <input id="angle3" type="number" value="60">
+
+    <label>Angle 4</label>
+    <input id="angle4" type="number" value="90">
+
+    <button onclick="calculateTrig()">
+        Calculate Trigonometric Values
+    </button>
+    <div id="trigResult" class="result"></div>
+</section>
+
+</main>
+
+<footer>
+    Ece Egeli | Geomatics Engineering | ITU | 2026
+</footer>
+
+</body>
+</html>
